@@ -159,3 +159,9 @@ This section supplements the maintainer-authored README above. The original text
 - Dispatching the nearest responder to a road accident
 - Coordinating a support point and ambulance
 - Handling a case when no responder is available
+
+---
+
+## Repository navigation
+
+[Alphabetical file index](FILE_INDEX.md)
