@@ -1,5 +1,29 @@
 # RapidAid Network
 
+<!-- BOOK-NAV-START -->
+## Contents
+
+| Chapter | Type |
+|---|---|
+| 01 · [Overview](#overview) | Chapter |
+| 02 · [Core Features](#core-features) | Chapter |
+| 03 · [System Components](#system-components) | Chapter |
+| 04 · [1. Fast Responders](#1-fast-responders) | Section |
+| 05 · [2. Support Points](#2-support-points) | Section |
+| 06 · [3. Ambulance Services](#3-ambulance-services) | Section |
+| 07 · [How It Works](#how-it-works) | Chapter |
+| 08 · [Decision Logic](#decision-logic) | Chapter |
+| 09 · [Tech Stack](#tech-stack) | Chapter |
+| 10 · [Future Enhancements](#future-enhancements) | Chapter |
+| 11 · [Research Potential](#research-potential) | Chapter |
+| 12 · [Installation](#installation) | Chapter |
+| 13 · [Author](#author) | Chapter |
+| 14 · [License](#license) | Chapter |
+<!-- BOOK-NAV-END -->
+
+---
+
+
 RapidAid Network is a multi-layer emergency response system designed to reduce response time during emergencies by combining fast responders, temporary support locations, and ambulance coordination.
 
 ---
@@ -160,8 +184,3 @@ This section supplements the maintainer-authored README above. The original text
 - Coordinating a support point and ambulance
 - Handling a case when no responder is available
 
----
-
-## Repository navigation
-
-[Alphabetical file index](FILE_INDEX.md)
