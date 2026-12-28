@@ -162,6 +162,19 @@ This section supplements the maintainer-authored README above. The original text
 
 ---
 
+## Tests & Experiments
+
+Verified locally on Node.js 22 (`2026-12-28`):
+
+| Check | Exact Command | Verified Result |
+|---|---|---|
+| Syntax check | `node --check dispatch_logic.js` | **Passed** |
+| Dispatch unit test suite | `npm test` (`node --test tests/*.test.cjs`) | **6 passed, 0 failed** (0.07s) |
+
+Covers haversine distance calculation, unavailable-responder filtering, `MINOR` / `MODERATE` / `CRITICAL` dispatch tiers, empty-pool handling, and unknown severity codes.
+
+---
+
 ## Repository navigation
 
 [Alphabetical file index](FILE_INDEX.md)
